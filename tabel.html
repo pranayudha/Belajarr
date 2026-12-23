@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>table</title>
+    </head>
+    <body>
+        <table style="border: 1px solid black;">
+            <colgroup>
+                <col span="1" style="background-color: yellow;"> <!-- kalau span="2", maka kolom 1 dan 2 -->
+                <col span="1" style="background-color: red;">
+                <col span="1" style="background-color: blue;"> <!-- Urutan kolom 123 -->
+            </colgroup>
+            <thead>
+                <tr>
+                    <th> Nama </th>
+                    <th colspan="2"> NIM </th> <!-- colspan="2" untuk menggabungkan kolom 2 dan 3 -->
+                    <th>Angkatan</th>
+                </tr>
+            </thead>
+            <tbody style ="text-align:center;">
+                <tr style="font-weight: bold;">
+                    <td>Rizky</td>
+                    <td colspan="2">123456789</td>
+                    <td>2020</td>
+                </tr>
+                <tr>
+                    <td>Rizky</td>
+                    <td colspan="2">123456789</td>
+                    <td>2020</td>
+                </tr>
+                <tr>
+                    <td>Rizky</td>
+                    <td colspan="2">123456789</td>
+                    <td>2020</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td rowspan="3">Ini adalah footer</td> <!-- rowspan="3" untuk menggabungkan baris 1,2,3 -->
+                </tr>
+            </tfoot>
+        </table>
+    </body>
+</html>

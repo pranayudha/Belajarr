@@ -5,20 +5,70 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="This is a semantic HTML example.">
+        <style>
+            header {
+            background-color: #f0f0f0;
+            padding: 50px;
+            text-align: center;
+            color: #333;    
+            }
+            nav{
+            background-color: #333;
+            padding: 10px;
+            color: white;    
+            }
+
+            nav ul {
+                list-style-type: none;
+                overflow: hidden;
+            }
+
+            nav li {
+                display: inline;
+            }
+            
+            nav a {
+                color: white;
+                text-decoration: none;
+                padding: 10px;
+            }
+
+            nav a:hover {
+                background-color: #555;
+            }
+
+            section{
+                padding: 50px;
+                margin: 20px;
+                border: 1px solid #ccc;
+
+            }
+            footer{
+                background-color: #f0f0f0;
+                padding: 20px;
+                text-align: center;
+                color: #333;    
+            }
+           
+            #footerrr{
+                color: red;
+            }
+
+        </style>    
     </head>
     <body>
-        <h1>Semantic HTML</h1>
         <header>
-            <h2>Header Section</h2>
+            <h1>Header Section</h1>
             <p>This is the header of the page.</p>
         </header>
+        <h2 style="color :white; background-color: #333; padding: 10px;">Navigation</h2>
         <nav>
-            <h2>Navigation</h2>
             <ul>
-                <li><a href="#section1">Section 1</a></li>
-                <li><a href="#section2">Section 2</a></li>
-                <li><a href="#section3">Section 3</a></li>
+                <li><a href="#section1" style="color :white">Section 1</a></li>
+                <li style="color :white"><a href="#section2" style="color :white">Section 2</a></li>
+                <li style="color :white"><a href="#section3" style="color :white">Section 3</a></li>
             </ul>
+
         </nav>
         <section id="section1">
             <article>
@@ -41,6 +91,7 @@
         <footer>
             <h2>Footer</h2>
             <p>Jolla <time datetime="2026-12-23">2026-12-23</time></p>
+            <p id="footerrr">This is the footer of the page.</p>
         </footer>
     </body>
 </html>
